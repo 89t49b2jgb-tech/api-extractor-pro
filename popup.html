@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { width: 460px; font-family: system-ui, sans-serif; margin: 0; padding: 12px; background: #0f172a; color: #f8fafc; }
+    .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+    h3 { margin: 0; font-size: 15px; color: #38bdf8; }
+    .guide { background: #1e293b; border-right: 3px solid #38bdf8; padding: 6px 10px; font-size: 11px; color: #cbd5e1; margin-bottom: 10px; border-radius: 4px; }
+    .url-box { display: flex; gap: 6px; margin-bottom: 12px; }
+    input { flex: 1; padding: 8px 10px; border-radius: 6px; border: 1px solid #334155; background: #1e293b; color: #fff; direction: ltr; font-size: 12px; }
+    button { cursor: pointer; border: none; border-radius: 6px; padding: 6px 12px; font-size: 12px; font-weight: bold; }
+    #scanBtn { background: #0284c7; color: white; }
+    #clearBtn { background: #dc2626; color: white; }
+    .list { max-height: 350px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+    .item { background: #1e293b; padding: 10px; border-radius: 8px; border: 1px solid #334155; font-size: 12px; }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+    .cat { font-weight: bold; color: #4ade80; font-size: 13px; }
+    .method { background: #334155; color: #e2e8f0; padding: 2px 6px; border-radius: 4px; font-size: 11px; }
+    .url { word-break: break-all; color: #94a3b8; direction: ltr; text-align: left; margin-bottom: 8px; font-family: monospace; font-size: 11px; }
+    .actions { display: flex; gap: 6px; }
+    .copyFull { background: #38bdf8; color: #0f172a; flex: 2; }
+    .copyUrl { background: #334155; color: #fff; flex: 1; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h3>🚀 مستخرج الـ APIs الذكي</h3>
+    <button id="clearBtn">مسح الكل</button>
+  </div>
+  <div class="guide">
+    <strong>طريقة الاستخدام:</strong> 1. اكتب رابط الموقع واضغط استخراج ← 2. انتظر تحميل الصفحة ← 3. اضغط "نسخ الكود" للبيانات اللي محتاجها.
+  </div>
+  <div class="url-box">
+    <input type="text" id="targetUrl" placeholder="https://example.com" />
+    <button id="scanBtn">استخراج</button>
+  </div>
+  <div id="apiList" class="list"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
